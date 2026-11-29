@@ -340,7 +340,7 @@ This field is a maximum of 2 bits wide, but may be omitted completely if only un
 [%autowidth,align="center",float="center",cols="<,<,<",options="header"]
 |===
 | *Field name* | *Bits* | *Description*
-|*format* | clog2(_dtype_width_p_) | Transaction class: +
+|*format* | See <<sec:dtrace-format>> | Transaction class: +
 00: Load or store +
 01: Multi-memory access load or store +
 (other codes select other packet formats)
